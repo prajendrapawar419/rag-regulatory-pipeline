@@ -1,0 +1,22 @@
+Basel III Liquidity Coverage Ratio (LCR)
+The LCR requires banks to maintain a minimum 100% ratio of High-Quality
+Liquid Assets (HQLA) to net cash outflows over a 30-day stress period.
+
+Net Stable Funding Ratio (NSFR)
+Banks must maintain an NSFR of at least 100%, defined as the ratio of
+available stable funding to required stable funding over a one-year horizon.
+
+Tier 1 Capital (CET1)
+Common Equity Tier 1 includes common shares, retained earnings, and
+accumulated other comprehensive income. Minimum CET1 ratio is 4.5% of
+risk-weighted assets.
+
+MiFID II Best Execution
+Investment firms must take all sufficient steps to obtain the best possible
+result for clients when executing orders. Factors include price, costs,
+speed, likelihood of execution, and size of order.
+
+MiFID II Transaction Reporting
+Firms must submit transaction reports no later than close of the following
+working day (T+1). Reports must include ISIN, quantity, price, and
+counterparty information as required by ESMA technical standards.
